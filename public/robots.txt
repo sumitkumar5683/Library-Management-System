@@ -1,0 +1,18 @@
+# LibraryPro - Robots.txt
+# https://www.robotstxt.org/
+
+User-agent: *
+
+# Allow public pages
+Allow: /
+Allow: /catalog
+Allow: /about
+Allow: /contact
+
+# Disallow admin and login areas
+Disallow: /admin
+Disallow: /login
+Disallow: /storage/
+
+# Sitemap (uncomment and update URL when available)
+# Sitemap: https://yourdomain.com/sitemap.xml
